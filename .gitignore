@@ -1,4 +1,5 @@
 .idea/
+.DS_Store
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -102,3 +103,6 @@ ENV/
 
 # mypy
 .mypy_cache/
+
+# Local copy of the parallel training corpus
+/wmt_zh_en_training_corpus.csv

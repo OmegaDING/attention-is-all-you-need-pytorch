@@ -1,0 +1,3 @@
+# Install the PyTorch wheel separately for your CPU or CUDA environment.
+numpy>=1.26,<3
+sentencepiece==0.2.1
